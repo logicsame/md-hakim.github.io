@@ -1,5 +1,27 @@
 # Rendered on the homepage. `group`: reviewed | preprint.
 # `authors` is an array; "MD Azizul Hakim" is bolded automatically.
+- id: iclr27
+  area: llm
+  venue_line: "ICLR 2027"
+  topics: ["LLM Reasoning", "Reinforcement Learning"]
+  group: reviewed
+  title: "Termination Calibration Recovers Answers That Reasoning Models Compute but Never Express"
+  authors: ["MD Azizul Hakim"]
+  sole: true
+  venue: "ICLR 2027"
+  venue_full: "International Conference on Learning Representations 2027"
+  feature: true
+  tldr: "Under token budgets, reasoning models fail mostly because they don't stop, not because they can't solve the problem. R3, a single reward that ties the stopping point to the model's own recent correct-solution lengths, recovers those answers."
+  links:
+    - { label: "Project page", url: "https://logicsame.github.io/" }
+  bibtex: |
+    @inproceedings{hakim2027termination,
+      title     = {Termination Calibration Recovers Answers That Reasoning Models Compute but Never Express},
+      author    = {Hakim, Md Azizul},
+      booktitle = {The Fifteenth International Conference on Learning Representations (ICLR)},
+      year      = {2027}
+    }
+
 - id: neurips26
   area: llm
   venue_line: "NeurIPS 2026 (Main Track, Poster)"
